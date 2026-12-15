@@ -1,0 +1,25 @@
+/* Enquiry text prepared by the demo form (hidden until the form is used). */
+.enquiry-text {
+  display: block;
+  margin: 14px 0 0;
+  padding: 16px 18px;
+  background: #f6f7f4;
+  border: 1px solid #dfe4e1;
+  border-radius: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #2b3d4a;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.enquiry-text[hidden] {
+  display: none;
+}
+
+.btn.is-disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.55;
+  pointer-events: none;
+}
