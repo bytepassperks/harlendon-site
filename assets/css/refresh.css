@@ -697,3 +697,8 @@ html.js .reveal {
     bottom: 20px;
   }
 }
+
+.impact .eyebrow,
+.on-dark .eyebrow {
+  color: #e2c18d;
+}
