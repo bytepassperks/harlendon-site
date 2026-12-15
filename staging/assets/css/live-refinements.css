@@ -1,0 +1,35 @@
+/* Live-site cues, concentrated in the header and capability overview. */
+.site-header .header-cta,.transformation-hero .bright-actions .btn-dark{
+  background:#efce82;color:#142a42;border-color:#9d762c;box-shadow:0 3px 0 #9a76284a
+}
+.site-header .header-cta:hover,.transformation-hero .bright-actions .btn-dark:hover{background:#f7dea2;color:#142a42}
+.transformation-hero h1,.cap-map-top h2{color:#142a42}
+.transformation-hero h1 em{color:#325b51}
+.cap-map{background:#fbf7e9;border-color:#c6b790;box-shadow:0 15px 40px #142a4213}
+.cap-map::before{background:radial-gradient(ellipse at 100% 0,#efe2ba 0%,transparent 57%),linear-gradient(140deg,#f9f5e9,#eff3e7)}
+.cap-map::after{background-image:radial-gradient(#76624356 .7px,transparent .9px)}
+.cap-map-top{min-height:56px}
+.cap-map-top p{color:#6b4e1d}
+.cap-map-link{background:#fffdf7;border-color:#c5c8b5}
+.cap-map-link:hover,.cap-map-link:focus-visible{background:#fff4d5;border-color:#8b692c}
+.cap-orbit{display:grid;place-items:center;position:relative;flex:none;width:58px;height:58px;border-radius:50%;isolation:isolate;margin-right:7px}
+.cap-orbit::before,.cap-orbit::after,.cap-orbit-track{content:"";position:absolute;inset:-7px;border:1px solid #a7833d;border-radius:50%;pointer-events:none}
+.cap-orbit::after{inset:0;background:linear-gradient(145deg,#2f5063,#10273e);border:1px solid #b39558;z-index:-1}
+.cap-map-top .cap-orbit img{display:block;width:26px;height:auto}
+.cap-orbit-track{inset:-7px;border-color:transparent;animation:brand-orbit 16s linear infinite}
+.cap-orbit-track::before{content:"";position:absolute;left:calc(50% - 3px);top:-3px;width:6px;height:6px;border-radius:50%;background:#856328;box-shadow:0 0 0 2px #faf5e5}
+@keyframes brand-orbit{to{transform:rotate(1turn)}}
+.cap-start{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:2px 0 -8px;color:#243950;font:800 12px/1.25 var(--sans);text-decoration:underline;text-underline-offset:3px}
+.cap-start:hover{color:#694e20}
+@media(max-width:760px){
+  .cap-map-top{min-height:42px}
+  .cap-orbit{width:38px;height:38px;margin-right:5px}
+  .cap-orbit::before,.cap-orbit-track{inset:-4px}
+  .cap-map-top .cap-orbit img{width:17px}
+}
+@media(prefers-reduced-motion:reduce){.cap-orbit-track{animation:none}}
+@media(max-width:365px){
+  .cap-map-top h2{font-size:20px}
+}
+
+.footer-parent{color:#e1e9e0;font-size:.8125rem;line-height:1.55;margin:10px 0 0;max-width:38ch;overflow-wrap:anywhere}.footer-parent strong{font-weight:650}

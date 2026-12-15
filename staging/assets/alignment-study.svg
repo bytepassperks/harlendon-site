@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 515">
+<title>Separate paths aligning and rising together</title>
+<defs>
+ <linearGradient id="board" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#10241d"/><stop offset="1" stop-color="#263e30"/></linearGradient>
+ <linearGradient id="cit" gradientUnits="userSpaceOnUse" x1="20" y1="440" x2="550" y2="121"><stop stop-color="#82944a"/><stop offset=".46" stop-color="#dbe682"/><stop offset="1" stop-color="#f3f8bb"/></linearGradient>
+ <linearGradient id="sage" gradientUnits="userSpaceOnUse" x1="10" y1="455" x2="550" y2="122"><stop stop-color="#415e47"/><stop offset=".52" stop-color="#86a47b"/><stop offset="1" stop-color="#b9d1a5"/></linearGradient>
+ <linearGradient id="deep" gradientUnits="userSpaceOnUse" x1="20" y1="480" x2="550" y2="175"><stop stop-color="#304b3a"/><stop offset="1" stop-color="#6f9270"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#e5efce" stroke-opacity=".12" stroke-width="1"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#e4efbc" stop-opacity=".2"/><stop offset="1" stop-color="#e4efbc" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect width="560" height="515"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="560" height="515" fill="url(#board)"/>
+<ellipse cx="334" cy="221" rx="332" ry="305" fill="url(#glow)"/>
+<rect x="25" y="71" width="510" height="366" fill="url(#grid)"/>
+<g fill="none">
+<path d="M-58 339 C33 369 112 381 184 325 S253 232 310 229 S365 304 425 283 S508 197 614 157" transform="translate(0 15)" stroke="#10261d" stroke-width="57"/><path d="M-58 339 C33 369 112 381 184 325 S253 232 310 229 S365 304 425 283 S508 197 614 157" transform="translate(0 11)" stroke="#253f30" stroke-width="53"/><path d="M-58 339 C33 369 112 381 184 325 S253 232 310 229 S365 304 425 283 S508 197 614 157" transform="translate(0 0)" stroke="url(#deep)" stroke-width="51"/><path d="M-58 339 C33 369 112 381 184 325 S253 232 310 229 S365 304 425 283 S508 197 614 157" transform="translate(0 -25)" stroke="#64856a" stroke-width="1"/><path d="M-58 286 C33 316 112 328 184 272 S253 179 310 176 S365 251 425 230 S508 144 614 104" transform="translate(0 15)" stroke="#10261d" stroke-width="57"/><path d="M-58 286 C33 316 112 328 184 272 S253 179 310 176 S365 251 425 230 S508 144 614 104" transform="translate(0 11)" stroke="#43634a" stroke-width="53"/><path d="M-58 286 C33 316 112 328 184 272 S253 179 310 176 S365 251 425 230 S508 144 614 104" transform="translate(0 0)" stroke="url(#sage)" stroke-width="51"/><path d="M-58 286 C33 316 112 328 184 272 S253 179 310 176 S365 251 425 230 S508 144 614 104" transform="translate(0 -25)" stroke="#a4c396" stroke-width="1"/><path d="M-58 233 C33 263 112 275 184 219 S253 126 310 123 S365 198 425 177 S508 91 614 51" transform="translate(0 15)" stroke="#10261d" stroke-width="57"/><path d="M-58 233 C33 263 112 275 184 219 S253 126 310 123 S365 198 425 177 S508 91 614 51" transform="translate(0 11)" stroke="#839355" stroke-width="53"/><path d="M-58 233 C33 263 112 275 184 219 S253 126 310 123 S365 198 425 177 S508 91 614 51" transform="translate(0 0)" stroke="url(#cit)" stroke-width="51"/><path d="M-58 233 C33 263 112 275 184 219 S253 126 310 123 S365 198 425 177 S508 91 614 51" transform="translate(0 -25)" stroke="#f0f5b9" stroke-width="1"/>
+</g>
+<path d="M25 71H535 M25 437H535" fill="none" stroke="#ecf2da" stroke-opacity=".42"/>
+<g stroke="#e1eab8" stroke-opacity=".75"><path d="M25 67v8m510-8v8M25 433v8m510-8v8"/><path d="M338 111h12m-6-6v12M130 386h12m-6-6v12"/></g>
+<g fill="#e8f1db" font-family="monospace" font-size="12" letter-spacing="1.6"><text x="25" y="43">H / FIELD STUDY</text><text x="535" y="43" text-anchor="end">FIG. 01</text><text x="25" y="478">SYSTEMS IN ALIGNMENT</text><text x="535" y="478" text-anchor="end">↗</text></g>
+</g></svg>

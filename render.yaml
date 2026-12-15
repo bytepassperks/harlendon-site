@@ -7,3 +7,9 @@ services:
     domains:
       - harlendon.com
       - harlendon.in
+  - type: web
+    name: harlendon-preview
+    runtime: static
+    rootDir: staging
+    staticPublishPath: .
+    autoDeployTrigger: commit
