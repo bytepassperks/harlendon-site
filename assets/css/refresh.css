@@ -94,6 +94,15 @@
   padding: 12px 22px;
 }
 
+.nav-toggle {
+  flex-direction: column;
+}
+
+.req {
+  color: #b5473c;
+  font-weight: 800;
+}
+
 /* ---------- Hero ---------- */
 
 .hero {
@@ -225,7 +234,11 @@
 }
 
 .eyebrow {
-  color: var(--gold-deep);
+  color: #8a6a35;
+}
+
+.method-note {
+  color: #8a6a35;
 }
 
 .h2 em {
@@ -317,7 +330,7 @@
   border: 1px solid rgba(212, 176, 106, 0.25);
   font-size: 10px;
   letter-spacing: 0.14em;
-  color: #8a6d3b;
+  color: #75592c;
 }
 
 .cap-icon {
@@ -333,7 +346,7 @@
 }
 
 .cap-tag {
-  color: var(--gold-deep);
+  color: #8a6a35;
 }
 
 /* ---------- Method ---------- */
@@ -561,5 +574,126 @@
   .dashboard,
   .form-card {
     border-radius: 20px;
+  }
+}
+
+/* ---------- Accessibility & usability pass (from visual audits) ---------- */
+
+.hero-eyebrow {
+  color: #f0d8a6;
+}
+
+.step-number {
+  color: #9a7a4a;
+}
+
+.pain-number {
+  color: #8a6a35;
+}
+
+.dash-tag {
+  color: #5f6b6c;
+}
+
+.demo-pill {
+  color: #75592c;
+}
+
+.dash-row.head {
+  color: #64716d;
+}
+
+.dash-note {
+  color: #5c6a67;
+}
+
+.kpi small {
+  color: #5f6b6d;
+}
+
+.kpi .trend {
+  color: #2f6b5c;
+}
+
+.pill.watch {
+  color: #8a6231;
+}
+
+.form-card .sub {
+  color: #55636a;
+}
+
+.form-note {
+  color: #667070;
+}
+
+.field .hint {
+  color: #5c675f;
+}
+
+.field input,
+.field select,
+.field textarea {
+  font-size: 16px;
+  border-color: #c8d0ca;
+}
+
+.field label {
+  color: #34464e;
+}
+
+.footer-links a {
+  display: inline-block;
+  padding: 6px 0;
+}
+
+.site-footer {
+  padding-bottom: 64px;
+}
+
+.nav.open {
+  box-shadow: 0 24px 40px rgba(0, 0, 0, 0.3), 0 0 0 100vmax rgba(4, 14, 26, 0.55);
+}
+
+html.js .reveal {
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+}
+
+@media (max-width: 600px) {
+  .eyebrow {
+    font-size: 12px;
+  }
+
+  .hero-eyebrow {
+    font-size: 10.5px;
+  }
+
+  .method-note {
+    font-size: 11.5px;
+  }
+
+  .hero-foot .wrap {
+    font-size: 10px;
+  }
+
+  .float-card strong {
+    font-size: 11.5px;
+  }
+
+  .float-card small {
+    font-size: 10.5px;
+  }
+
+  .dash-tag,
+  .demo-pill {
+    font-size: 9.5px;
+  }
+
+  .kpi small {
+    font-size: 10px;
+  }
+
+  .to-top {
+    bottom: 20px;
   }
 }

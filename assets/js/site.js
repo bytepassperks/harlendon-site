@@ -168,7 +168,7 @@
         "Company: " + data.company,
         "Email: " + data.email,
         "Phone: " + (data.phone || "Not provided"),
-        "Interest: " + data.need,
+        "Interest: " + (data.need || "Not specified"),
         "",
         "Challenge:",
         data.message
@@ -220,7 +220,7 @@
       copyBtn.textContent = "Copy enquiry text";
 
       // Open the visitor's email app with the enquiry ready to send.
-      var subject = "HARLENDON enquiry: " + data.company + " (" + data.need + ")";
+      var subject = "HARLENDON enquiry: " + data.company + " (" + (data.need || "General enquiry") + ")";
       var mailto = "mailto:consult@harlendon.com"
         + "?subject=" + encodeURIComponent(subject)
         + "&body=" + encodeURIComponent(enquiry);

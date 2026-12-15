@@ -13,7 +13,7 @@
   </script>
   <link rel="canonical" href="https://harlendon.com/">
   <title>HARLENDON — Your Business Transformation Partner</title>
-  <meta name="description" content="HARLENDON is your business transformation partner. We analyze, optimize and accelerate operations through practical strategy, automation, technology and people development.">
+  <meta name="description" content="HARLENDON helps businesses analyze, optimize and accelerate operations through practical strategy, automation, technology and people development.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta property="og:title" content="HARLENDON — Your Business Transformation Partner">
@@ -333,7 +333,7 @@
         </div>
         <div class="form-card reveal">
           <h3>Start a conversation</h3>
-          <p class="sub">Tell us a little about your business. We'll use this to understand where a discussion could begin.</p>
+          <p class="sub">Tell us a little about your business. We'll use this to understand where a discussion could begin. Fields marked <span class="req">*</span> are required.</p>
           <form id="enquiryForm" novalidate>
             <p class="field-error" id="formError" role="alert">Please complete the highlighted fields.</p>
             <div class="hp-field" aria-hidden="true">
@@ -341,16 +341,17 @@
               <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
             </div>
             <div class="form-row">
-              <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" required autocomplete="name" placeholder="Full name"></div>
-              <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" required autocomplete="organization" placeholder="Business name"></div>
+              <div class="field"><label for="name">Your name <span class="req" aria-hidden="true">*</span></label><input id="name" name="name" type="text" required autocomplete="name" placeholder="Full name"></div>
+              <div class="field"><label for="company">Company <span class="req" aria-hidden="true">*</span></label><input id="company" name="company" type="text" required autocomplete="organization" placeholder="Business name"></div>
             </div>
             <div class="form-row">
-              <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
+              <div class="field"><label for="email">Work email <span class="req" aria-hidden="true">*</span></label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
               <div class="field"><label for="phone">Phone <span class="hint">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number"></div>
             </div>
             <div class="field">
               <label for="need">What would you like help with?</label>
               <select id="need" name="need">
+                <option value="" selected>Select an area</option>
                 <option value="Business efficiency &amp; processes">Business efficiency &amp; processes</option>
                 <option value="Software &amp; automation">Software &amp; automation</option>
                 <option value="People &amp; training">People &amp; training</option>
@@ -359,7 +360,7 @@
                 <option value="General business transformation">General business transformation</option>
               </select>
             </div>
-            <div class="field has-hint"><label for="message">Tell us about the challenge</label><textarea id="message" name="message" required placeholder="What's happening in your business, and what would you like to improve?"></textarea></div>
+            <div class="field has-hint"><label for="message">Tell us about the challenge <span class="req" aria-hidden="true">*</span></label><textarea id="message" name="message" required placeholder="What's happening in your business, and what would you like to improve?"></textarea></div>
             <div class="submit-row">
               <button class="btn btn-dark" type="submit">Send enquiry</button>
               <span class="small">This opens your email app with the message ready to send.</span>
@@ -406,6 +407,83 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg>
   </a>
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://harlendon.com/#organization",
+        "name": "HARLENDON",
+        "url": "https://harlendon.com/",
+        "description": "HARLENDON is a business transformation partner. We analyze, optimize and accelerate operations through practical strategy, automation, technology and people development.",
+        "email": "consult@harlendon.com",
+        "telephone": "+91-94980-80941",
+        "logo": "https://harlendon.com/assets/harlendon-logo-512.png",
+        "image": "https://harlendon.com/assets/harlendon-og.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "IN"
+        },
+        "areaServed": "IN",
+        "knowsAbout": [
+          "Business process improvement",
+          "Software and automation",
+          "Practical AI solutions",
+          "Training and team capability",
+          "Brand, marketing and growth",
+          "Business transformation"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://harlendon.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you only provide AI and software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Technology is one part of the solution. We also work on business processes, employee capabilities, growth, operational coordination and specialist projects where they are relevant."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need to replace our current software?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not necessarily. We first assess what already works. Improving configuration, integrations and processes can be more efficient than replacing an existing system."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can HARLENDON support different industries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our transformation method is designed to adapt across industries. Each engagement means learning your operations and involving the relevant domain specialists."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the monthly partnership work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We agree on the scope, support levels, improvement priorities, responsibilities and commercial terms. Major new work outside that agreement is scoped separately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens after the initial assessment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We propose a prioritized roadmap, explain expected costs and delivery responsibilities, and proceed with implementation only after you approve an agreed scope."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <script src="assets/js/site.js"></script>
   <script src="assets/js/refresh.js"></script>
 </body>
