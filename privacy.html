@@ -3,6 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      var host = location.hostname.toLowerCase();
+      if (host === "harlendon.in" || host === "www.harlendon.in") {
+        location.replace("https://harlendon.com" + location.pathname + location.search + location.hash);
+      }
+    })();
+  </script>
+  <link rel="canonical" href="https://harlendon.com/privacy.html">
   <title>Privacy notice — HARLENDON</title>
   <meta name="description" content="How HARLENDON handles personal information shared through this website.">
   <meta name="robots" content="noindex">

@@ -3,6 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      var host = location.hostname.toLowerCase();
+      if (host === "harlendon.in" || host === "www.harlendon.in") {
+        location.replace("https://harlendon.com" + location.pathname + location.search + location.hash);
+      }
+    })();
+  </script>
+  <link rel="canonical" href="https://harlendon.com/">
   <title>HARLENDON — Your Business Transformation Partner</title>
   <meta name="description" content="HARLENDON is your business transformation partner. We analyze, optimize and accelerate operations through practical strategy, automation, technology and people development.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
