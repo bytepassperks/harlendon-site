@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: harlendon-site
+    runtime: static
+    staticPublishPath: .
+    autoDeployTrigger: commit
+    domains:
+      - harlendon.com
+      - harlendon.in
