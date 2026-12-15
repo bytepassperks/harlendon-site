@@ -807,10 +807,19 @@ html.js .reveal {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .orbit-a,
-  .orbit-b,
-  .orb {
-    animation: none;
+  /* Keep the signature orbit alive, but calm the larger movements. */
+  .hero-art .orbit-a {
+    animation: orbit-a 28s linear infinite !important;
+  }
+
+  .hero-art .orbit-b {
+    animation: orbit-b 40s linear infinite !important;
+  }
+
+  .hero-art .orb,
+  .hero-art .orb::after,
+  .hero-art .ring {
+    animation: none !important;
   }
 
   .hero-stage {
