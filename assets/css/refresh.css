@@ -702,3 +702,118 @@ html.js .reveal {
 .on-dark .eyebrow {
   color: #e2c18d;
 }
+
+/* ---------- Hero orbit, float and pointer interaction ---------- */
+
+.hero-art {
+  perspective: 1100px;
+}
+
+.hero-stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.orbit {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.orbit-a {
+  inset: 0;
+  animation: orbit-a 28s linear infinite;
+}
+
+.orbit-b {
+  inset: 13%;
+  animation: orbit-b 40s linear infinite;
+}
+
+.orbit i {
+  position: absolute;
+  top: -3.5px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  margin-left: -3.5px;
+  border-radius: 50%;
+  background: var(--gold-bright);
+  box-shadow: 0 0 16px rgba(237, 199, 108, 0.9);
+}
+
+.orbit-b i {
+  width: 5px;
+  height: 5px;
+  margin-left: -2.5px;
+  background: #80c7c4;
+  box-shadow: 0 0 14px rgba(128, 199, 196, 0.9);
+}
+
+@keyframes orbit-a {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-b {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.orb {
+  animation: orb-float 8s ease-in-out infinite;
+}
+
+@keyframes orb-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.orb::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 50%;
+  background: radial-gradient(
+    220px circle at calc(50% + var(--mx, 0) * 34px) calc(50% + var(--my, 0) * 34px),
+    rgba(246, 221, 157, 0.22),
+    transparent 62%
+  );
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.ring.r1 {
+  animation-duration: 60s;
+}
+
+.ring.r2 {
+  animation-duration: 44s;
+}
+
+.ring.r3 {
+  animation-duration: 32s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-a,
+  .orbit-b,
+  .orb {
+    animation: none;
+  }
+
+  .hero-stage {
+    transform: none !important;
+  }
+}
