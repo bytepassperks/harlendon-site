@@ -6,3 +6,15 @@ services:
     autoDeployTrigger: commit
     domains:
       - harlendon.com
+  - type: web
+    name: harlendon-in
+    runtime: static
+    rootDir: redirect-in
+    staticPublishPath: .
+    autoDeployTrigger: commit
+    domains:
+      - harlendon.in
+    routes:
+      - type: redirect
+        source: /*
+        destination: https://harlendon.com/*
