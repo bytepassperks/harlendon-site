@@ -1,0 +1,565 @@
+/* ==========================================================================
+   HARLENDON — visual refresh layer (loaded last)
+   A calmer, more premium finish: gold gradients, softer surfaces, pill
+   buttons, refined cards and micro-interactions. Safe to remove.
+   ========================================================================== */
+
+:root {
+  --gold-grad: linear-gradient(120deg, #f6dd9d 0%, #edc76c 46%, #c9a45f 100%);
+  --shadow-xs: 0 1px 2px rgba(8, 26, 45, 0.05);
+  --shadow-sm: 0 1px 2px rgba(8, 26, 45, 0.05), 0 10px 28px rgba(8, 26, 45, 0.07);
+  --shadow-md: 0 2px 4px rgba(8, 26, 45, 0.05), 0 22px 48px rgba(8, 26, 45, 0.11);
+  --shadow-lg: 0 30px 80px rgba(8, 26, 45, 0.18);
+}
+
+/* ---------- Reading progress ---------- */
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 300;
+  width: 0;
+  height: 2px;
+  background: var(--gold-grad);
+  box-shadow: 0 0 12px rgba(237, 199, 108, 0.6);
+  transition: width 0.1s linear;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  transition: background 0.3s, box-shadow 0.3s, height 0.3s var(--ease);
+}
+
+.site-header.scrolled {
+  background: rgba(6, 20, 35, 0.94);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+}
+
+.brand-mark img {
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
+}
+
+.brand-text {
+  background: linear-gradient(180deg, #ffffff, #d9e2ea);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  border-radius: 999px;
+  padding: 16px 30px;
+  letter-spacing: 0.015em;
+}
+
+.btn-gold {
+  background: var(--gold-grad);
+  box-shadow: 0 12px 26px rgba(201, 164, 95, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.btn-gold:hover {
+  background: linear-gradient(120deg, #ffe9b3 0%, #f2d07d 46%, #d3ad66 100%);
+  box-shadow: 0 16px 34px rgba(201, 164, 95, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.btn-dark {
+  background: linear-gradient(150deg, #12314f, #0c243c);
+  box-shadow: 0 12px 26px rgba(12, 36, 60, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.btn-dark:hover {
+  background: linear-gradient(150deg, #17405f, #0e2a45);
+  box-shadow: 0 16px 34px rgba(12, 36, 60, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.btn-gold::after,
+.btn-dark::after {
+  content: "→";
+  font-size: 15px;
+  line-height: 1;
+  margin-left: 2px;
+  transition: transform 0.25s var(--ease);
+}
+
+.btn-gold:hover::after,
+.btn-dark:hover::after {
+  transform: translateX(4px);
+}
+
+.header-cta {
+  padding: 12px 22px;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  background:
+    radial-gradient(1100px 640px at 80% 8%, rgba(237, 199, 108, 0.14), transparent 55%),
+    radial-gradient(900px 700px at 8% 90%, rgba(61, 122, 116, 0.16), transparent 60%),
+    linear-gradient(118deg, #07182a 0%, #0f2c48 58%, #143653 100%);
+}
+
+.hero h1 em {
+  background: var(--gold-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.04em;
+}
+
+.hero h1 {
+  text-wrap: balance;
+  max-width: none;
+}
+
+.hero-eyebrow {
+  padding: 8px 16px;
+  border: 1px solid rgba(237, 199, 108, 0.28);
+  border-radius: 999px;
+  background: rgba(237, 199, 108, 0.06);
+  font-size: 10.5px;
+  letter-spacing: 0.22em;
+}
+
+.hero-eyebrow::before {
+  display: none;
+}
+
+.hero-intro {
+  color: #c2d0dc;
+}
+
+.hero-tagline span {
+  color: #9fb2c4;
+}
+
+.hero-foot {
+  background: rgba(4, 14, 26, 0.35);
+}
+
+/* Hero artwork */
+
+.ring {
+  transition: border-color 0.4s;
+}
+
+.ring.r1 {
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.1);
+  animation: spin 90s linear infinite;
+}
+
+.ring.r2 {
+  border-style: dashed;
+  animation: spin-reverse 70s linear infinite;
+}
+
+.ring.r3 {
+  animation: spin 50s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spin-reverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.orb {
+  box-shadow: 0 0 0 16px rgba(212, 176, 106, 0.06), 0 0 0 1px rgba(237, 199, 108, 0.35),
+    0 46px 100px rgba(0, 0, 0, 0.45), inset 0 0 60px rgba(91, 160, 170, 0.14);
+}
+
+.orb::after {
+  content: "";
+  position: absolute;
+  inset: -14px;
+  border-radius: 50%;
+  border: 1px solid rgba(237, 199, 108, 0.16);
+  animation: orb-pulse 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes orb-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.045);
+    opacity: 1;
+  }
+}
+
+.float-card {
+  border-radius: 14px;
+  background: rgba(19, 40, 60, 0.78);
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: border-color 0.3s, transform 0.3s var(--ease), box-shadow 0.3s;
+}
+
+.float-card:hover {
+  border-color: rgba(237, 199, 108, 0.5);
+  box-shadow: 0 30px 64px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.float-card .glyph {
+  background: linear-gradient(160deg, rgba(237, 199, 108, 0.2), rgba(237, 199, 108, 0.04));
+  border-radius: 9px;
+}
+
+/* ---------- Section rhythm ---------- */
+
+.section {
+  padding: 118px 0;
+}
+
+.eyebrow {
+  color: var(--gold-deep);
+}
+
+.h2 em {
+  background: linear-gradient(120deg, #c9a45f 0%, #b18d5b 45%, #96723a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.04em;
+}
+
+.on-dark .h2 em {
+  background: var(--gold-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.capabilities,
+.partnership {
+  position: relative;
+}
+
+.capabilities::before,
+.partnership::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 176, 106, 0.4), transparent);
+}
+
+/* ---------- Problem list ---------- */
+
+.pain {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.4));
+  border: 1px solid rgba(226, 223, 213, 0.7);
+  border-radius: 14px;
+  box-shadow: var(--shadow-xs);
+}
+
+.pain:hover {
+  border-color: rgba(212, 176, 106, 0.55);
+  box-shadow: var(--shadow-sm);
+  transform: translateX(6px);
+}
+
+.pain-number {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #f6edd9, #efe4c9);
+  border: 1px solid rgba(212, 176, 106, 0.35);
+  font-size: 18px;
+}
+
+.philosophy {
+  background: linear-gradient(140deg, #e9efe9, #e2eae4);
+  border-left: 0;
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(61, 122, 116, 0.18);
+  border-left: 3px solid var(--teal);
+}
+
+/* ---------- Capability cards ---------- */
+
+.cap {
+  border-radius: 18px;
+  border-color: #e6e2d6;
+  box-shadow: var(--shadow-xs);
+  background: linear-gradient(180deg, #fdfcf8, #f8f6f0);
+}
+
+.cap:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 176, 106, 0.45);
+  box-shadow: var(--shadow-md);
+}
+
+.cap-num {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #f2ecdd;
+  border: 1px solid rgba(212, 176, 106, 0.25);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: #8a6d3b;
+}
+
+.cap-icon {
+  border-radius: 12px;
+  background: linear-gradient(160deg, rgba(237, 199, 108, 0.18), rgba(237, 199, 108, 0.04));
+  border-color: rgba(212, 176, 106, 0.4);
+  transition: background 0.3s, transform 0.3s var(--ease);
+}
+
+.cap:hover .cap-icon {
+  transform: scale(1.06) rotate(-3deg);
+  background: linear-gradient(160deg, rgba(237, 199, 108, 0.3), rgba(237, 199, 108, 0.08));
+}
+
+.cap-tag {
+  color: var(--gold-deep);
+}
+
+/* ---------- Method ---------- */
+
+.step {
+  transition: background 0.25s, padding-left 0.25s var(--ease);
+}
+
+.step:hover {
+  background: rgba(255, 255, 255, 0.6);
+  padding-left: 10px;
+  border-radius: 10px;
+}
+
+.step-number {
+  color: #b18d5b;
+}
+
+/* ---------- Impact / dashboard ---------- */
+
+.impact {
+  background:
+    radial-gradient(800px 500px at 90% 0%, rgba(63, 131, 135, 0.18), transparent 60%),
+    linear-gradient(150deg, #0b2238, #0c243c 60%, #0a1f35);
+}
+
+.dashboard {
+  border-radius: 26px;
+  border-color: rgba(216, 224, 222, 0.9);
+  box-shadow: 0 46px 100px rgba(0, 0, 0, 0.38), inset 0 1px 0 #ffffff;
+}
+
+.kpi {
+  border-radius: 12px;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.25s var(--ease), box-shadow 0.25s;
+}
+
+.kpi:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.dash-table {
+  border-radius: 12px;
+}
+
+.pill {
+  border-radius: 999px;
+}
+
+/* ---------- Industries ---------- */
+
+.industry {
+  border-radius: 14px;
+  box-shadow: var(--shadow-xs);
+  background: linear-gradient(180deg, #ffffff, #fbfaf5);
+}
+
+.industry:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212, 176, 106, 0.45);
+  box-shadow: var(--shadow-sm);
+}
+
+.industry svg {
+  padding: 10px;
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  background: linear-gradient(160deg, rgba(237, 199, 108, 0.2), rgba(237, 199, 108, 0.05));
+  border: 1px solid rgba(212, 176, 106, 0.3);
+}
+
+/* ---------- Assessment ---------- */
+
+.assess-card {
+  border-radius: 26px;
+  border-color: rgba(219, 225, 220, 0.9);
+  box-shadow: var(--shadow-md);
+}
+
+.choice {
+  border-radius: 12px;
+  background: #fbfbf7;
+  transition: border-color 0.2s, background 0.2s, transform 0.2s var(--ease),
+    box-shadow 0.2s;
+}
+
+.choice:hover {
+  border-color: rgba(183, 155, 112, 0.7);
+  box-shadow: var(--shadow-xs);
+}
+
+.choice[aria-pressed="true"] {
+  border-color: #b79b70;
+  background: linear-gradient(160deg, #faf3e1, #f5edda);
+  box-shadow: 0 0 0 1px #b79b70 inset, 0 6px 18px rgba(183, 155, 112, 0.16);
+}
+
+.choice[aria-pressed="true"]::before {
+  content: "✓";
+  margin-right: 8px;
+  color: var(--gold-deep);
+  font-weight: 800;
+}
+
+.assess-result {
+  border-radius: 0 14px 14px 0;
+  background: linear-gradient(140deg, #eef5f0, #e9f1ec);
+}
+
+/* ---------- Partnership stages ---------- */
+
+.stage {
+  border-radius: 18px;
+  box-shadow: var(--shadow-xs);
+  background: linear-gradient(180deg, #fdfcf8, #f8f6f0);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s;
+}
+
+.stage:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.stage.featured {
+  background: linear-gradient(155deg, #12314f, #0c243c 65%, #0a1f35);
+  box-shadow: 0 30px 60px rgba(12, 36, 60, 0.32);
+}
+
+.stage-index {
+  font-size: 34px;
+}
+
+/* ---------- FAQ ---------- */
+
+.faq-item summary {
+  transition: color 0.2s;
+}
+
+.faq-item summary:hover {
+  color: var(--gold-deep);
+}
+
+.faq-item[open] .icon {
+  background: var(--gold-grad);
+  border-color: transparent;
+  color: var(--navy);
+}
+
+/* ---------- Contact / form ---------- */
+
+.contact {
+  background:
+    radial-gradient(900px 600px at 85% 15%, rgba(63, 131, 135, 0.16), transparent 60%),
+    linear-gradient(150deg, #0b2238, #0c243c 60%, #0a1f35);
+}
+
+.form-card {
+  border-radius: 26px;
+  box-shadow: var(--shadow-lg);
+}
+
+.field input,
+.field select,
+.field textarea {
+  border-radius: 10px;
+  background: #fbfcf9;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--gold-deep);
+  box-shadow: 0 0 0 4px rgba(212, 176, 106, 0.16);
+}
+
+.field label {
+  letter-spacing: 0.01em;
+}
+
+.contact-details a {
+  text-underline-offset: 3px;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  position: relative;
+  background: linear-gradient(180deg, #071a2d, #061524);
+}
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(237, 199, 108, 0.45), transparent);
+}
+
+.to-top {
+  border-radius: 999px;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 600px) {
+  .section {
+    padding: 72px 0;
+  }
+
+  .btn {
+    padding: 15px 24px;
+  }
+
+  .hero-eyebrow {
+    padding: 7px 13px;
+    font-size: 9.5px;
+  }
+
+  .assess-card,
+  .dashboard,
+  .form-card {
+    border-radius: 20px;
+  }
+}
